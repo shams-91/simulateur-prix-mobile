@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulateur prix mobile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="title">
+    <h1>Simulateur prix mobile</h1>
+    <p id="maj" class="muted"></p>
+  </div>
+  <label class="switch" title="Affiche les champs de saisie des prix">
+    <input type="checkbox" id="modeConseiller"> <span>Mode conseiller</span>
+  </label>
+</header>
+
+<main>
+  <!-- Étape 1 : choix du téléphone -->
+  <section id="catalogue">
+    <div class="filters">
+      <input id="recherche" type="search" placeholder="Rechercher un modèle (ex. 18 Pro Max)" autocomplete="off">
+      <div id="marques" class="chips"></div>
+    </div>
+    <div id="grille" class="grid"></div>
+  </section>
+
+  <!-- Étape 2 : simulation -->
+  <section id="simulation" hidden>
+    <button id="retour" class="link">← Tous les téléphones</button>
+    <div class="phone-head">
+      <img id="photo" alt="">
+      <div>
+        <p id="marque" class="muted"></p>
+        <h2 id="modele"></h2>
+        <div class="row">
+          <span class="lbl">Capacité</span>
+          <div id="capacites" class="chips"></div>
+        </div>
+        <div class="row">
+          <span class="lbl">Client</span>
+          <div class="seg" id="typeClient">
+            <button data-v="nouveau" class="on">Nouveau client</button>
+            <button data-v="existant">Déjà client</button>
+          </div>
+        </div>
+        <div class="row">
+          <span class="lbl">Forfait</span>
+          <div class="seg" id="forfait">
+            <button data-v="200go" class="on">200 Go</button>
+            <button data-v="300go">300 Go</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cards">
+      <article class="card" id="c-comptant"></article>
+      <article class="card" id="c-forfait"></article>
+      <article class="card accent" id="c-financement"></article>
+    </div>
+
+    <div id="saisie" class="saisie" hidden></div>
+
+    <p class="legal" id="mentions"></p>
+  </section>
+</main>
+
+<footer class="muted small">
+  Simulation indicative à partir des prix publics de boutique.orange.fr et des prix saisis en boutique.
+  Seuls les prix confirmés lors de la commande font foi.
+  <span class="tools">
+    <button id="exporter" class="link">Exporter mes prix saisis</button>
+    <label class="link">Importer<input id="importer" type="file" accept=".json" hidden></label>
+  </span>
+</footer>
+
+<script src="data/catalogue.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
