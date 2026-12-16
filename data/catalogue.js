@@ -1,6 +1,6 @@
 window.CATALOGUE = {
  "source": "boutique.orange.fr (pages publiques)",
- "misAJour": "2026-12-15T12:49+00:00",
+ "misAJour": "2026-12-16T08:21+00:00",
  "forfaits": {
   "200go": {
    "prix": 37.99,
@@ -69,21 +69,21 @@ window.CATALOGUE = {
    "url": "https://boutique.orange.fr/mobile/details/apple-iphone-16-outremer-128go"
   },
   {
-   "seoId": "apple-iphone-16e-noir-128go",
+   "seoId": "apple-iphone-16e-blanc-128go",
    "brand": "Apple",
    "model": "iPhone 16e",
    "capacite": "128 Go",
    "capaciteGo": 128,
-   "couleur": "noir",
+   "couleur": "blanc",
    "enStock": true,
-   "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2F636x900-mobile-1_67b74f0379a95f14bc6dc9d2.png?format=504x504&saveas=webp&saveasquality=80",
-   "offre": "apple-iphone-16e-noir-128go-ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVALB-ORANGE",
+   "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2F636x900-mobile-10_67b748fa9af4b4799b766938.png?format=504x504&saveas=webp&saveasquality=80",
+   "offre": "apple-iphone-16e-blanc-128go-ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVALB-ORANGE",
    "prixAvecForfaitNouveauClient": 89.0,
    "prixAvecForfaitSansPromo": 129.0,
    "promo": "Économisez 40€",
    "promoFin": "23/12/2026",
    "financement": [],
-   "url": "https://boutique.orange.fr/mobile/details/apple-iphone-16e-noir-128go"
+   "url": "https://boutique.orange.fr/mobile/details/apple-iphone-16e-blanc-128go"
   },
   {
    "seoId": "apple-iphone-17-brume-256go",
@@ -386,15 +386,15 @@ window.CATALOGUE = {
    "url": "https://boutique.orange.fr/mobile/details/iphone-17e-blanc-512go"
   },
   {
-   "seoId": "apple-iphone-18-pro-bordeaux-256-go",
+   "seoId": "apple-iphone-18-pro-argent-256-go",
    "brand": "Apple",
    "model": "iPhone 18 Pro",
    "capacite": "256 Go",
    "capaciteGo": 256,
-   "couleur": "Bordeaux",
+   "couleur": "Argent",
    "enStock": true,
-   "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2FiPhone_18_Pro_Burgundy_PDP_Image_Position_1__fr-FR_6aa2d8067fd3db7d849cdd64.png?format=504x504&saveas=webp&saveasquality=80",
-   "offre": "apple-iphone-18-pro-bordeaux-256-go-ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVALB-ORANGE",
+   "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2FiPhone_18_Pro_Silver_PDP_Image_Position_1__fr-FR_6aa2d50f6842f011a328060b.jpg?format=504x504&saveas=webp&saveasquality=80",
+   "offre": "apple-iphone-18-pro-argent-256-go-ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVALB-ORANGE",
    "prixAvecForfaitNouveauClient": 709.0,
    "prixAvecForfaitSansPromo": 839.0,
    "promo": "Économisez 130€",
@@ -433,7 +433,7 @@ window.CATALOGUE = {
      "montantFinance": 709.0
     }
    ],
-   "url": "https://boutique.orange.fr/mobile/details/apple-iphone-18-pro-bordeaux-256-go"
+   "url": "https://boutique.orange.fr/mobile/details/apple-iphone-18-pro-argent-256-go"
   },
   {
    "seoId": "apple-iphone-18-pro-argent-512-go",
@@ -1261,7 +1261,7 @@ window.CATALOGUE = {
    "capacite": "256 Go",
    "capaciteGo": 256,
    "couleur": "Gris",
-   "enStock": true,
+   "enStock": false,
    "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2F2026_AVENGER_1KSP_moto_ai_Silhouette_5200_Hero_6a799e3c396a160cad34751f.png?format=504x504&saveas=webp&saveasquality=80",
    "offre": "motorola-edge-70-fusion-5g-gris-256go-ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVAL2-ORANGE",
    "prixAvecForfaitNouveauClient": 5.0,
@@ -1295,7 +1295,7 @@ window.CATALOGUE = {
    "capacite": "256 Go",
    "capaciteGo": 256,
    "couleur": "gris",
-   "enStock": true,
+   "enStock": false,
    "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2F2026_Naples_Basic_Arctic_Seal_Hero_698efa46374020252702047f.png?crop=0,0,0,0&format=504x504&saveas=webp&saveasquality=80",
    "offre": "motorola-moto-g67-5g-gris-256go-ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVAL2-ORANGE",
    "prixAvecForfaitNouveauClient": 5.0,
@@ -2561,15 +2561,15 @@ window.CATALOGUE = {
    "url": "https://boutique.orange.fr/mobile/details/xiaomi-18-pro-max-noir-256-go"
   },
   {
-   "seoId": "xiaomi-18-pro-max-bordeaux-512-go",
+   "seoId": "xiaomi-18-pro-max-noir-512-go",
    "brand": "Xiaomi",
    "model": "18 Pro Max",
    "capacite": "512 Go",
    "capaciteGo": 512,
-   "couleur": "Bordeaux",
+   "couleur": "Noir",
    "enStock": true,
-   "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2FXiaomi_18_Pro_Max_Visuel_Bordeaux_01_6ad8c31f595b2220c2f3073c.png?format=504x504&saveas=webp&saveasquality=80",
-   "offre": "xiaomi-18-pro-max-bordeaux-512-go-ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVALB-ORANGE",
+   "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2FXiaomi_18_Pro_Max_Visuel_Noir_01_6ad8c23de82da64bf21f40d4.png?format=504x504&saveas=webp&saveasquality=80",
+   "offre": "xiaomi-18-pro-max-noir-512-go-ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVALB-ORANGE",
    "prixAvecForfaitNouveauClient": 799.0,
    "prixAvecForfaitSansPromo": 999.0,
    "promo": "Économisez 200€",
@@ -2608,7 +2608,7 @@ window.CATALOGUE = {
      "montantFinance": 799.0
     }
    ],
-   "url": "https://boutique.orange.fr/mobile/details/xiaomi-18-pro-max-bordeaux-512-go"
+   "url": "https://boutique.orange.fr/mobile/details/xiaomi-18-pro-max-noir-512-go"
   },
   {
    "seoId": "xiaomi-redmi-17-5g-noir-128go",
