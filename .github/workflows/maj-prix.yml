@@ -2,8 +2,9 @@ name: Mise à jour des prix
 
 on:
   schedule:
-    # 9h30 heure de Paris (07:30 UTC en été, 08:30 UTC en hiver) :
-    # les deux horaires sont planifiés, l'étape "heure" garde le bon.
+    # Avant 10h heure de Paris, été comme hiver. GitHub peut lancer une
+    # tâche planifiée avec du retard : deux passages, le second ne
+    # change rien si les prix n'ont pas bougé.
     - cron: "30 7 * * *"
     - cron: "30 8 * * *"
   workflow_dispatch:
@@ -19,22 +20,13 @@ jobs:
   maj:
     runs-on: ubuntu-latest
     steps:
-      - name: heure
-        id: h
-        run: |
-          H=$(TZ=Europe/Paris date +%H)
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$H" = "09" ]; then echo "go=1" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
-        if: steps.h.outputs.go == '1'
       - uses: actions/setup-python@v5
-        if: steps.h.outputs.go == '1'
         with:
           python-version: "3.12"
       - name: Collecte des prix publics
-        if: steps.h.outputs.go == '1'
         run: python3 -I scripts/scrape.py
       - name: Enregistrement
-        if: steps.h.outputs.go == '1'
         run: |
           git config user.name "maj-prix"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
