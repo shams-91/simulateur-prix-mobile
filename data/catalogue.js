@@ -1,6 +1,6 @@
 window.CATALOGUE = {
  "source": "boutique.orange.fr (pages publiques)",
- "misAJour": "2026-12-20T09:03+00:00",
+ "misAJour": "2026-12-21T08:36+00:00",
  "forfaits": {
   "200go": {
    "prix": 37.99,
@@ -992,7 +992,7 @@ window.CATALOGUE = {
    "capacite": "2 To",
    "capaciteGo": 2048,
    "couleur": "Blanc",
-   "enStock": true,
+   "enStock": false,
    "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2FApple-iPhone-Duo-5G-Double-eSIM-256-Go-Blanc-stellaire_6aa3c7f26842f011a3280642.png?format=504x504&saveas=webp&saveasquality=80",
    "offre": "apple-iphone-duo-blanc-stellaire-2-to-ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVALB-ORANGE",
    "prixAvecForfaitNouveauClient": 2899.0,
@@ -2216,7 +2216,7 @@ window.CATALOGUE = {
    "capacite": "1 To",
    "capaciteGo": 1024,
    "couleur": "Graphite",
-   "enStock": true,
+   "enStock": false,
    "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2FCarrousel_01_Samsung_Galaxy_ZFold8_Ultra_Graphite_6a50af822603a55b1b60ebe8.png?format=504x504&saveas=webp&saveasquality=80",
    "offre": "samsung-galaxy-z-fold8-ultra-graphite-1to--ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVALB-ORANGE",
    "prixAvecForfaitNouveauClient": 1799.0,
