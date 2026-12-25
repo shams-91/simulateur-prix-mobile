@@ -1,6 +1,6 @@
 window.CATALOGUE = {
  "source": "boutique.orange.fr (pages publiques)",
- "misAJour": "2026-12-24T09:15+00:00",
+ "misAJour": "2026-12-25T08:25+00:00",
  "forfaits": {
   "200go": {
    "prix": 37.99,
@@ -1649,7 +1649,7 @@ window.CATALOGUE = {
    "capacite": "256 Go",
    "capaciteGo": 256,
    "couleur": "Bleu",
-   "enStock": false,
+   "enStock": true,
    "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2FCarrousel_01_Samsung_Galaxy_S26_FE_Bleu_6a7b3824da99f701a106f2d2.png?format=504x504&saveas=webp&saveasquality=80",
    "offre": "samsung-galaxy-s26-fe-bleu-256-go-ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVALB-ORANGE",
    "prixAvecForfaitNouveauClient": 39.0,
@@ -1760,15 +1760,15 @@ window.CATALOGUE = {
    "url": "https://boutique.orange.fr/mobile/details/samsung-galaxy-s26-plus-noir-512go"
   },
   {
-   "seoId": "samsung-galaxy-s26-ultra-violet-256go",
+   "seoId": "samsung-galaxy-s26-ultra-noir-256go",
    "brand": "Samsung",
    "model": "Galaxy S26 Ultra",
    "capacite": "256 Go",
    "capaciteGo": 256,
-   "couleur": "Violet",
+   "couleur": "noir",
    "enStock": true,
-   "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2FBanner_Ultra_Violet-_636x900_69dcf52d6c87af49a142dddb.png?format=504x504&saveas=webp&saveasquality=80",
-   "offre": "samsung-galaxy-s26-ultra-violet-256go-ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVALB-ORANGE",
+   "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2FBanner_Ultra_Noir_-_636x900_69dcf5461dfb3a57fa1d00d6.png?format=504x504&saveas=webp&saveasquality=80",
+   "offre": "samsung-galaxy-s26-ultra-noir-256go-ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVALB-ORANGE",
    "prixAvecForfaitNouveauClient": 579.0,
    "prixAvecForfaitSansPromo": 849.0,
    "promo": "Économisez 270€",
@@ -1807,7 +1807,7 @@ window.CATALOGUE = {
      "montantFinance": 579.0
     }
    ],
-   "url": "https://boutique.orange.fr/mobile/details/samsung-galaxy-s26-ultra-violet-256go"
+   "url": "https://boutique.orange.fr/mobile/details/samsung-galaxy-s26-ultra-noir-256go"
   },
   {
    "seoId": "samsung-galaxy-z-flip7-noir-absolu-256go",
