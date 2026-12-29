@@ -1,6 +1,6 @@
 window.CATALOGUE = {
  "source": "boutique.orange.fr (pages publiques)",
- "misAJour": "2026-12-29T15:54+00:00",
+ "misAJour": "2026-12-29T16:41+00:00",
  "forfaits": {
   "200go": {
    "prix": 37.99,
@@ -2394,15 +2394,15 @@ window.CATALOGUE = {
    "url": "https://boutique.orange.fr/mobile/details/xiaomi-18-pro-noir-256-go"
   },
   {
-   "seoId": "xiaomi-18-pro-noir-512-go",
+   "seoId": "xiaomi-18-pro-bordeaux-512-go-",
    "brand": "Xiaomi",
    "model": "18 Pro",
    "capacite": "512 Go",
    "capaciteGo": 512,
-   "couleur": "Noir",
+   "couleur": "Bordeaux",
    "enStock": true,
-   "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2FXiaomi_18_Pro_Visuel_Noir_01_6ad8be82595b2220c2f30727.png?format=504x504&saveas=webp&saveasquality=80",
-   "offre": "xiaomi-18-pro-noir-512-go-ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVALB-ORANGE",
+   "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2FXiaomi_18_Pro_Visuel_Bordeaux_01_6ad8bd5d2bd58e094b811675.png?format=504x504&saveas=webp&saveasquality=80",
+   "offre": "xiaomi-18-pro-bordeaux-512-go--ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVALB-ORANGE",
    "prixAvecForfaitNouveauClient": 599.0,
    "prixAvecForfaitSansPromo": 799.0,
    "promo": "Économisez 200€",
@@ -2441,7 +2441,7 @@ window.CATALOGUE = {
      "montantFinance": 599.0
     }
    ],
-   "url": "https://boutique.orange.fr/mobile/details/xiaomi-18-pro-noir-512-go"
+   "url": "https://boutique.orange.fr/mobile/details/xiaomi-18-pro-bordeaux-512-go-"
   },
   {
    "seoId": "xiaomi-18-pro-max-noir-256-go",
