@@ -1,6 +1,6 @@
 window.CATALOGUE = {
  "source": "boutique.orange.fr (pages publiques)",
- "misAJour": "2026-12-31T15:36+00:00",
+ "misAJour": "2026-12-31T16:37+00:00",
  "forfaits": {
   "200go": {
    "prix": 37.99,
@@ -536,15 +536,15 @@ window.CATALOGUE = {
    "url": "https://boutique.orange.fr/mobile/details/apple-iphone-18-pro-argent-2-to"
   },
   {
-   "seoId": "apple-iphone-18-pro-max-argent-256-go",
+   "seoId": "apple-iphone-18-pro-max-bordeaux-256-go",
    "brand": "Apple",
    "model": "iPhone 18 Pro Max",
    "capacite": "256 Go",
    "capaciteGo": 256,
-   "couleur": "Argent",
+   "couleur": "Bordeaux",
    "enStock": true,
-   "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2FiPhone_18_Pro_Max_Silver_PDP_Image_Position_1__fr-FR_6aa3b727fa7b8763b6443d05.png?format=504x504&saveas=webp&saveasquality=80",
-   "offre": "apple-iphone-18-pro-max-argent-256-go-ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVALB-ORANGE",
+   "image": "https://proxymedia.woopic.com/api/v1/images/2709%2Fterminaux%2FiPhone_18_Pro_Max_Burgundy_PDP_Image_Position_1__fr-FR_6aa3b47c7fd3db7d849cdd7d.png?format=504x504&saveas=webp&saveasquality=80",
+   "offre": "apple-iphone-18-pro-max-bordeaux-256-go-ACQUISITION_FORFAIT-ACQ_SUBSIDIZED_STANDARD_FVALB-ORANGE",
    "prixAvecForfaitNouveauClient": 849.0,
    "prixAvecForfaitSansPromo": 979.0,
    "promo": "Économisez 130€",
@@ -583,7 +583,7 @@ window.CATALOGUE = {
      "montantFinance": 849.0
     }
    ],
-   "url": "https://boutique.orange.fr/mobile/details/apple-iphone-18-pro-max-argent-256-go"
+   "url": "https://boutique.orange.fr/mobile/details/apple-iphone-18-pro-max-bordeaux-256-go"
   },
   {
    "seoId": "apple-iphone-18-pro-max-argent-512-go",
